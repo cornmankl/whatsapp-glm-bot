@@ -1,0 +1,399 @@
+/* Bot Toggle Button */
+#bot-toggle {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 9999;
+}
+
+#bot-toggle-btn {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: #25D366;
+  border: none;
+  color: white;
+  cursor: pointer;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+  transition: all 0.3s ease;
+}
+
+#bot-toggle-btn:hover {
+  background: #128C7E;
+  transform: scale(1.1);
+}
+
+/* Bot Sidebar */
+#bot-sidebar {
+  position: fixed;
+  top: 0;
+  right: -400px;
+  width: 400px;
+  height: 100vh;
+  background: white;
+  box-shadow: -2px 0 10px rgba(0,0,0,0.1);
+  z-index: 10000;
+  transition: right 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+#bot-sidebar.active {
+  right: 0;
+}
+
+/* Bot Header */
+.bot-header {
+  padding: 20px;
+  background: #128C7E;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.bot-header h2 {
+  margin: 0;
+  font-size: 18px;
+}
+
+#close-bot {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 24px;
+  cursor: pointer;
+  padding: 0;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Bot Tabs */
+.bot-tabs {
+  display: flex;
+  background: #f5f5f5;
+  border-bottom: 1px solid #ddd;
+}
+
+.bot-tab {
+  flex: 1;
+  padding: 12px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.bot-tab:hover {
+  background: #e9e9e9;
+}
+
+.bot-tab.active {
+  background: white;
+  border-bottom: 2px solid #25D366;
+  color: #25D366;
+}
+
+/* Bot Content */
+.bot-content {
+  flex: 1;
+  overflow-y: auto;
+  padding: 20px;
+}
+
+.bot-tab-content {
+  display: none;
+}
+
+.bot-tab-content.active {
+  display: block;
+}
+
+/* Stats Grid */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.stat-card {
+  background: #f8f9fa;
+  padding: 15px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.stat-card h3 {
+  margin: 0 0 10px 0;
+  font-size: 14px;
+  color: #666;
+}
+
+.stat-card p {
+  margin: 0;
+  font-size: 24px;
+  font-weight: bold;
+  color: #25D366;
+}
+
+/* Quick Actions */
+.quick-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.quick-actions button {
+  flex: 1;
+  padding: 10px;
+  background: #25D366;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.3s ease;
+}
+
+.quick-actions button:hover {
+  background: #128C7E;
+}
+
+/* Template/Workflow List */
+.template-header, .workflow-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.template-header h3, .workflow-header h3 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.template-list, .workflow-list {
+  margin-bottom: 20px;
+}
+
+.template-item, .workflow-item {
+  background: #f8f9fa;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.template-info h4, .workflow-info h4 {
+  margin: 0 0 5px 0;
+  font-size: 14px;
+}
+
+.template-info p, .workflow-info p {
+  margin: 0;
+  font-size: 12px;
+  color: #666;
+}
+
+.template-actions, .workflow-actions {
+  margin-top: 10px;
+  display: flex;
+  gap: 10px;
+}
+
+.template-actions button, .workflow-actions button {
+  padding: 5px 10px;
+  font-size: 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.edit-template, .edit-workflow {
+  background: #007bff;
+  color: white;
+}
+
+.delete-template, .delete-workflow {
+  background: #dc3545;
+  color: white;
+}
+
+/* Template/Workflow Editor */
+.template-editor, .workflow-editor {
+  background: #f8f9fa;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.template-editor h3, .workflow-editor h3 {
+  margin: 0 0 15px 0;
+  font-size: 16px;
+}
+
+.template-editor input, .workflow-editor input,
+.template-editor select, .workflow-editor select,
+.template-editor textarea, .workflow-editor textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.template-editor textarea, .workflow-editor textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.template-actions, .workflow-actions {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+}
+
+/* Settings */
+.settings-section {
+  margin-bottom: 25px;
+}
+
+.settings-section h3 {
+  margin: 0 0 15px 0;
+  font-size: 16px;
+  color: #333;
+}
+
+.settings-section label {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.settings-section input[type="checkbox"] {
+  margin-right: 8px;
+}
+
+.settings-section input[type="text"],
+.settings-section input[type="password"],
+.settings-section input[type="url"],
+.settings-section input[type="number"],
+.settings-section select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.settings-section button {
+  padding: 10px 20px;
+  background: #25D366;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.3s ease;
+}
+
+.settings-section button:hover {
+  background: #128C7E;
+}
+
+/* Modal */
+.bot-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10001;
+}
+
+.modal-content {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  width: 90%;
+  max-width: 500px;
+  max-height: 80vh;
+  overflow-y: auto;
+}
+
+.modal-content h3 {
+  margin: 0 0 15px 0;
+  font-size: 18px;
+}
+
+.modal-actions {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+  margin-top: 20px;
+}
+
+.modal-actions button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+#send-broadcast {
+  background: #25D366;
+  color: white;
+}
+
+#cancel-broadcast {
+  background: #6c757d;
+  color: white;
+}
+
+/* Notification */
+.bot-notification {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  padding: 15px 20px;
+  background: #25D366;
+  color: white;
+  border-radius: 4px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+  z-index: 10002;
+  opacity: 0;
+  transform: translateY(-20px);
+  transition: all 0.3s ease;
+}
+
+.bot-notification.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.bot-notification.error {
+  background: #dc3545;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  #bot-sidebar {
+    width: 100%;
+    right: -100%;
+  }
+  
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+}

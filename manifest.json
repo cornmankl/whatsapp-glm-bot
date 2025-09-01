@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "WhatsApp Business Bot",
+  "version": "1.0",
+  "description": "Complete WhatsApp bot with GLM-4.5 integration",
+  "permissions": [
+    "storage",
+    "activeTab",
+    "scripting",
+    "unlimitedStorage",
+    "webNavigation",
+    "downloads"
+  ],
+  "host_permissions": [
+    "https://web.whatsapp.com/*",
+    "https://open.bigmodel.cn/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://web.whatsapp.com/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [{
+    "resources": ["assets/*"],
+    "matches": ["https://web.whatsapp.com/*"]
+  }]
+}
